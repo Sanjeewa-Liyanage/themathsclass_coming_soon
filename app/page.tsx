@@ -47,9 +47,9 @@ export default function Home() {
           </div>
 
           {/* Right — hero image + math symbols */}
-          <div className="flex-1 relative flex items-end justify-center min-h-[280px] md:min-h-[420px] self-end pt-10 md:pt-0">
+          <div className="flex-1 relative flex items-end justify-center min-h-[280px] md:min-h-[420px] self-end pt-10 md:pt-0 w-full">
             {/* Decorative math symbols (behind teacher) */}
-            <Image src="/Pi.svg" width={175} height={175} className="absolute bottom-110 left-30 md:right-32 w-16 h-16 md:w-44 md:h-44 opacity-70 pointer-events-none z-0 floating-slow" alt={"Pi"} />
+            <Image src="/Pi.svg" width={175} height={175} className="absolute top-0 right-12 md:top-auto md:bottom-110 left-auto md:left-30 md:right-32 w-16 h-16 md:w-44 md:h-44 opacity-70 pointer-events-none z-0 floating-slow" alt={"Pi"} />
             <Image src="/Lambda.svg" width={170} height={170} className="absolute top-30 right-4 md:right-20 w-14 h-14 md:w-44 md:h-44 opacity-70 pointer-events-none z-0 floating" alt={""} />
             <Image src="/Sigma.svg" width={160} height={140} className="absolute bottom-20 left-2 md:left-8 w-12 h-12 md:w-40 md:h-36 opacity-70 pointer-events-none z-0 floating-fast" alt={""} />
 
